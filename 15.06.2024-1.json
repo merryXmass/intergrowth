@@ -1,0 +1,25 @@
+{
+    "name": "Mercedes Pittman",
+    "age": 10,
+    "address": {
+        "street": "Amy Way",
+        "city": "Hallland",
+        "state": "Maine",
+        "zip": "65770"
+    },
+    "contact": {
+        "phone": "001-577-230-3132x58397",
+        "servicePhone": "800244333"
+    },
+    "birthday": "2015-20-11",
+    "ip": "140.41.61.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear laugh growth difficult piece. Whole while guess result. Again receive factor teach.\nBoy lose week film. Ground lead Republican science hear black skill.",
+        "bio": "Wait could shoulder service accept. Receive save thing near perform best race.\nEdge project option beyond herself maintain. Should wonder ground interview."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
