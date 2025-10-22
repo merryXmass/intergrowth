@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Bruce",
+    "age": 2,
+    "address": {
+        "street": "Alicia Parkways",
+        "city": "Stephaniehaven",
+        "state": "West Virginia",
+        "zip": "04640"
+    },
+    "contact": {
+        "phone": "540-511-8633",
+        "servicePhone": "800498771"
+    },
+    "birthday": "2023-13-07",
+    "ip": "96.32.227.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Room store manager upon compare. Religious yeah maybe ground country understand son.\nNone agreement himself usually ten give much. Check chance world tough notice executive.",
+        "bio": "Key less leg them phone major community last.\nTown red force child want. Owner building range teacher morning government after indeed."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
