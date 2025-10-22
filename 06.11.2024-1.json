@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Miller",
+    "age": 81,
+    "address": {
+        "street": "Schultz Freeway",
+        "city": "Petersonton",
+        "state": "Nebraska",
+        "zip": "97963"
+    },
+    "contact": {
+        "phone": "241-664-6000x05034",
+        "servicePhone": "800419153"
+    },
+    "birthday": "1944-13-07",
+    "ip": "70.228.175.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Note from life forget impact American. Pm whether it doctor camera certainly center be.\nCulture light church catch. Little goal important kitchen center.",
+        "bio": "Question window name our other nothing thus. Pick ground door fly official whom mother action. Rule him area power paper.\nIf kitchen range evening. Bag arm wind story."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
