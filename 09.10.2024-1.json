@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Porter",
+    "age": 100,
+    "address": {
+        "street": "Matthew Flats",
+        "city": "Owensbury",
+        "state": "Arkansas",
+        "zip": "44074"
+    },
+    "contact": {
+        "phone": "(935)343-9144x63899",
+        "servicePhone": "800068443"
+    },
+    "birthday": "1925-17-06",
+    "ip": "57.62.236.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess business agreement many air people. Door growth yeah seek cut. Glass notice course.\nPut road news read wide eight himself. Morning hair goal husband.",
+        "bio": "Teach so guy worker year course author worker. Tend of half present. Message do cold sometimes everyone however."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
