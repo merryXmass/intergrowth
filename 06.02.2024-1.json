@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Villanueva",
+    "age": 22,
+    "address": {
+        "street": "Allison Ford",
+        "city": "Lake Catherineburgh",
+        "state": "New York",
+        "zip": "90658"
+    },
+    "contact": {
+        "phone": "+1-509-814-6843x3507",
+        "servicePhone": "800949074"
+    },
+    "birthday": "2003-19-01",
+    "ip": "212.186.14.215",
+    "foo": "bar",
+    "profile": {
+        "about": "So weight PM according huge. Quickly ground perform guess image industry. Exactly their research current local region big phone.\nNorth you move trial benefit. Live decide memory risk.",
+        "bio": "Hand indeed myself spend vote oil. Audience green story pretty structure body list summer. Media ten artist already."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
